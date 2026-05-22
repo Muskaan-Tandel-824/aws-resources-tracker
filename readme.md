@@ -1,6 +1,6 @@
 # aws-resources-tracker 🚀
 
-A simple Shell Script to track and list AWS Resources automatically.
+A Shell Script to automatically track and list AWS Resources for DevOps Engineers.
 
 ---
 
@@ -13,7 +13,7 @@ A simple Shell Script to track and list AWS Resources automatically.
 
 ## 📌 About the Project
 
-`aws-resources-tracker` ek Shell Script hai jo automatically aapke **AWS account ke resources** ki list nikalta hai. DevOps engineers ke liye ye ek useful tool hai jo daily AWS usage track karne mein help karta hai.
+`aws-resources-tracker` is a Bash Shell Script that automatically fetches and displays the list of **AWS Resources** from your AWS account. It is a handy tool for DevOps Engineers to monitor daily AWS usage.
 
 ---
 
@@ -21,10 +21,10 @@ A simple Shell Script to track and list AWS Resources automatically.
 
 | # | Service | Description |
 |---|---------|-------------|
-| 1 | **AWS S3** | S3 Buckets ki list |
-| 2 | **AWS EC2** | EC2 Instances ki detail |
-| 3 | **AWS Lambda** | Lambda Functions ki list |
-| 4 | **AWS IAM** | IAM Users ki list |
+| 1 | **AWS S3** | Lists all S3 Buckets |
+| 2 | **AWS EC2** | Lists all EC2 Instances |
+| 3 | **AWS Lambda** | Lists all Lambda Functions |
+| 4 | **AWS IAM** | Lists all IAM Users |
 
 ---
 
@@ -38,13 +38,13 @@ aws-resources-tracker/
 
 ---
 
-## ✅ Prerequisites (Jaruri Cheezein)
+## ✅ Prerequisites
 
-- AWS Account hona chahiye
-- AWS CLI install hona chahiye
-- AWS CLI configure hona chahiye
+- An active AWS Account
+- AWS CLI installed on your machine
+- AWS CLI configured with valid credentials
 
-### AWS CLI Configure karo:
+### Configure AWS CLI:
 ```bash
 aws configure
 ```
@@ -57,19 +57,19 @@ Default output format : json
 
 ---
 
-## ▶️ How to Run (Kaise Chalayein)
+## ▶️ How to Run
 
-**Step 1: Permission do**
+**Step 1: Give execute permission**
 ```bash
 chmod 777 aws-resources-tracker.sh
 ```
 
-**Step 2: Script run karo**
+**Step 2: Run the script**
 ```bash
 ./aws-resources-tracker.sh
 ```
 
-**Step 3: Output file mein save karo (Optional)**
+**Step 3: Save output to a file (Optional)**
 ```bash
 ./aws-resources-tracker.sh > output.txt
 ```
@@ -100,13 +100,13 @@ print list of iam users
 ```
 Script Start
      ↓
-S3 Buckets List
+List S3 Buckets
      ↓
-EC2 Instances List
+List EC2 Instances
      ↓
-Lambda Functions List
+List Lambda Functions
      ↓
-IAM Users List
+List IAM Users
      ↓
 Script End ✅
 ```
@@ -119,4 +119,4 @@ This project is open source and free to use.
 
 ---
 
-> 💡 **Tip:** Agar aap regularly track karna chahte ho toh `cron job` se schedule kar sakte ho!
+> 💡 **Tip:** You can schedule this script using a `cron job` to automatically track AWS resources at regular intervals!
